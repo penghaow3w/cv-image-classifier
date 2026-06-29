@@ -1,0 +1,24 @@
+# 数据集（可重新下载）
+data/
+
+# 模型输出
+outputs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 环境
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
+Thumbs.db
